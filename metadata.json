@@ -1,0 +1,6 @@
+{
+  "name": "Jugnu Kids",
+  "description": "Colorful bilingual English and Urdu learning app for children aged 3 to 7 with ABC, 123, Colors, Animals, Alif Bay, and a playful Quiz Game.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
